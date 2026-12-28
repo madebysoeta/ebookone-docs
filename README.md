@@ -63,15 +63,3 @@ Kindle / 楽天Kobo / DMMブックス / ebookjapan / コミックシーモア / 
 - データの扱いは [プライバシーポリシー](https://ebookone.pages.dev/app/privacy.html) にまとめています。
 - 各ストアとは関係のない個人の制作物です。ストア名・サービス名は各社の商標です。
 
-## ファイル
-
-| 場所 | 中身 |
-|---|---|
-| `紹介/` | 紹介ページ(公開先の `/`) |
-| `index.html` | 本棚のページ(公開先の `/app/`) |
-| `feedback.html` | 不具合の報告・要望を送るページ(送った内容は `functions/api/feedback.js` が GitHub の issue にする。Cloudflare Pages で動く) |
-| `news.html` | お知らせ(追加した機能の一覧。中身は `機能/app/js/news.js`) |
-| `機能/app/` | 見た目(css)と動き(js)、アイコン |
-| `機能/extension/` | 拡張機能 |
-| `機能/sync-worker/` | 同期・コピー用のサーバー(Cloudflare Workers) |
-| `機能/doly/` | ヨドバシの本を Doly で開くための設定(Windows) |
